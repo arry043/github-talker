@@ -1,0 +1,25 @@
+name: Feature request
+description: Something the tool should do and does not.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What you were trying to do when you wanted this. A concrete repository and question is worth more than a category.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like it to do
+      description: What the tool would show or return, and what would tell you it worked.
+    validations:
+      required: true
+  - type: checkboxes
+    id: pull-request
+    attributes:
+      label: Would you open the pull request yourself?
+      options:
+        - label: Yes, if the approach is agreed first.
+        - label: No, I am suggesting it only.
